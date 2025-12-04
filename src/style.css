@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-100;
+  }
+}
+
+@layer components {
+  .video-control {
+    @apply hover:bg-gray-700 rounded transition-colors duration-200;
+  }
+  
+  .progress-bar {
+    @apply w-full h-1 bg-gray-600 rounded-full cursor-pointer;
+  }
+  
+  .progress-filled {
+    @apply h-full bg-blue-500 rounded-full transition-all duration-100;
+  }
+}
